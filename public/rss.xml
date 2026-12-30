@@ -8,6 +8,19 @@
     <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog.eluvix.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>EluvixOS v0.39.0: Permafrost Glass Console, Fleet Attestation &amp; Sovereign Ecosystem</title>
+      <link>https://blog.eluvix.com/posts/eluvixos-v0-39-0-permafrost-glass-console-and-sovereign-ecosystem/</link>
+      <guid isPermaLink="true">https://blog.eluvix.com/posts/eluvixos-v0-39-0-permafrost-glass-console-and-sovereign-ecosystem/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Introducing EluvixOS v0.39.0 — consolidating the zero-privilege Permafrost :8443 Glass Console, monotonic WORM retention ratchets, Fleet Central pinned-TLS attestation, new storage/guest plugins, Node.js 24 LTS, Tri-BOM signing, and the launch of blog.eluvix.com.</description>
+      <category>Release</category>
+      <category>eluvixos</category>
+      <category>permafrost</category>
+      <category>release</category>
+      <category>security</category>
+      <category>zfs</category>
+    </item>
+    <item>
       <title>Introducing the Eluvix Journal</title>
       <link>https://blog.eluvix.com/posts/introducing-the-eluvix-blog/</link>
       <guid isPermaLink="true">https://blog.eluvix.com/posts/introducing-the-eluvix-blog/</guid>

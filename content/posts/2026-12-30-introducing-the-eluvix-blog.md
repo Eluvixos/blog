@@ -5,7 +5,7 @@ summary: "Welcome to blog.eluvix.com — release deep dives, kernel and eBPF pos
 author: "Eluvix Engineering"
 category: "Announcement"
 tags: ["eluvix", "eluvixos", "permafrost", "sovereign-ai"]
-featured: true
+featured: false
 ---
 
 We launched **blog.eluvix.com** as a dedicated home for engineering updates, release walkthroughs, security write-ups, and hard-won lab postmortems across the Eluvix ecosystem.
