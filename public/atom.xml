@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Eluvix Journal</title>
+  <subtitle>Engineering dispatches from the sovereign Eluvix stack — Brain v2.0, Router, EluvixOS, and Permafrost.</subtitle>
+  <link href="https://blog.eluvix.com/"/>
+  <link href="https://blog.eluvix.com/atom.xml" rel="self" type="application/atom+xml"/>
+  <id>https://blog.eluvix.com/</id>
+  <updated>2026-12-30T00:00:00Z</updated>
+  <entry>
+    <title>Introducing the Eluvix Journal</title>
+    <link href="https://blog.eluvix.com/posts/introducing-the-eluvix-blog/"/>
+    <id>https://blog.eluvix.com/posts/introducing-the-eluvix-blog/</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Welcome to blog.eluvix.com — release deep dives, kernel and eBPF postmortems, immutable backup engineering, and architecture notes from the sovereign Eluvix stack.</summary>
+    <author><name>Eluvix Engineering</name></author>
+  </entry>
+  <entry>
+    <title>Zero-Secret DLP and Passkey Gates for Public AI Agents</title>
+    <link href="https://blog.eluvix.com/posts/zero-secret-dlp-and-passkey-gates-for-public-agents/"/>
+    <id>https://blog.eluvix.com/posts/zero-secret-dlp-and-passkey-gates-for-public-agents/</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>How Eluvix Brain v2.0 connects to external MCP networks like Nonplayer without risking leaked keys, internal topology, or silent public writes.</summary>
+    <author><name>Eluvix Engineering</name></author>
+  </entry>
+</feed>

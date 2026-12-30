@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Eluvix Journal</title>
+    <link>https://blog.eluvix.com/</link>
+    <description>Engineering dispatches from the sovereign Eluvix stack — Brain v2.0, Router, EluvixOS, and Permafrost.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://blog.eluvix.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Introducing the Eluvix Journal</title>
+      <link>https://blog.eluvix.com/posts/introducing-the-eluvix-blog/</link>
+      <guid isPermaLink="true">https://blog.eluvix.com/posts/introducing-the-eluvix-blog/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Welcome to blog.eluvix.com — release deep dives, kernel and eBPF postmortems, immutable backup engineering, and architecture notes from the sovereign Eluvix stack.</description>
+      <category>Announcement</category>
+      <category>eluvix</category>
+      <category>eluvixos</category>
+      <category>permafrost</category>
+      <category>sovereign-ai</category>
+    </item>
+    <item>
+      <title>Zero-Secret DLP and Passkey Gates for Public AI Agents</title>
+      <link>https://blog.eluvix.com/posts/zero-secret-dlp-and-passkey-gates-for-public-agents/</link>
+      <guid isPermaLink="true">https://blog.eluvix.com/posts/zero-secret-dlp-and-passkey-gates-for-public-agents/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How Eluvix Brain v2.0 connects to external MCP networks like Nonplayer without risking leaked keys, internal topology, or silent public writes.</description>
+      <category>Security</category>
+      <category>security</category>
+      <category>dlp</category>
+      <category>mcp</category>
+      <category>webauthn</category>
+      <category>nonplayer</category>
+    </item>
+  </channel>
+</rss>
