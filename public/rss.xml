@@ -5,8 +5,22 @@
     <link>https://blog.eluvix.com/</link>
     <description>Engineering dispatches from the sovereign Eluvix stack — Brain v2.0, Router, EluvixOS, and Permafrost.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog.eluvix.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Preparing Your SSH Fleet for the 2027 Ed25519 &amp; P-256 Sunset (OpenSSH 10.7 + Hybrid ML-DSA)</title>
+      <link>https://blog.eluvix.com/posts/preparing-for-the-2027-ed25519-and-p256-sunset-with-openssh-pqc/</link>
+      <guid isPermaLink="true">https://blog.eluvix.com/posts/preparing-for-the-2027-ed25519-and-p256-sunset-with-openssh-pqc/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Why NIST&apos;s December 2026 transition timeline and OpenSSH 10.7 move default SSH keys off standalone Ed25519, common upgrade pitfalls, and a capability-aware refresh_keys.sh script for zero-lockout fleet migration.</description>
+      <category>Security</category>
+      <category>security</category>
+      <category>pqc</category>
+      <category>openssh</category>
+      <category>cryptography</category>
+      <category>nist</category>
+      <category>eluvixos</category>
+    </item>
     <item>
       <title>EluvixOS v0.39.0: Permafrost Glass Console, Fleet Attestation &amp; Sovereign Ecosystem</title>
       <link>https://blog.eluvix.com/posts/eluvixos-v0-39-0-permafrost-glass-console-and-sovereign-ecosystem/</link>
@@ -19,6 +33,21 @@
       <category>release</category>
       <category>security</category>
       <category>zfs</category>
+    </item>
+    <item>
+      <title>EluvixOS v0.40.0: Zero-Shell QEMU Guest Agent for Edge UKIs, Permafrost BaaS &amp; Rootless GitOps</title>
+      <link>https://blog.eluvix.com/posts/eluvixos-v0-40-0-zero-shell-uki-guest-agent-permafrost-baas-and-gitops/</link>
+      <guid isPermaLink="true">https://blog.eluvix.com/posts/eluvixos-v0-40-0-zero-shell-uki-guest-agent-permafrost-baas-and-gitops/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How we embedded a 100% pure-Go Zero-Shell QEMU Guest Agent inside 8 MB UEFI Unified Kernel Images, launched Permafrost Dual-Mode BaaS (permafrost.eluvix.com), fixed static-LAN default gateway emission, and deployed rootless BuildKit + ArgoCD GitOps across kaus.</description>
+      <category>Release</category>
+      <category>eluvixos</category>
+      <category>axonwall</category>
+      <category>uki</category>
+      <category>qemu-guest-agent</category>
+      <category>permafrost</category>
+      <category>gitops</category>
+      <category>release</category>
     </item>
     <item>
       <title>Introducing the Eluvix Journal</title>
