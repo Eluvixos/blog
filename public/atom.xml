@@ -5,7 +5,23 @@
   <link href="https://blog.eluvix.com/"/>
   <link href="https://blog.eluvix.com/atom.xml" rel="self" type="application/atom+xml"/>
   <id>https://blog.eluvix.com/</id>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
+  <entry>
+    <title>EluvixOS v0.41.0: Standalone Permafrost, Live Static-IP Transition Fix, and ZFS/LDAP Hardening</title>
+    <link href="https://blog.eluvix.com/posts/eluvixos-v0-41-0-static-transition-fix-permafrost-split-and-ops-hardening/"/>
+    <id>https://blog.eluvix.com/posts/eluvixos-v0-41-0-static-transition-fix-permafrost-split-and-ops-hardening/</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>EluvixOS v0.41.0 completes the extraction of Permafrost into its own AGPL-3.0 repository, fixes a real-world DHCP-to-static lease-expiry outage bug in eluvixd, and rolls up ZFS/LDAP operator tooling from v0.40.x.</summary>
+    <author><name>Eluvix Engineering</name></author>
+  </entry>
+  <entry>
+    <title>Permafrost Is Now Standalone (AGPL-3.0): Why Your Backup Writer Should Never Have Delete Permissions</title>
+    <link href="https://blog.eluvix.com/posts/permafrost-open-source-baas-and-zero-delete-writers/"/>
+    <id>https://blog.eluvix.com/posts/permafrost-open-source-baas-and-zero-delete-writers/</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>We extracted Permafrost into its own AGPL-3.0 repository (Eluvixos/permafrost v0.41.0), removed s3:DeleteObject from the backup writer IAM policy, and launched our MSP Wholesale Partner tier.</summary>
+    <author><name>Eluvix Engineering</name></author>
+  </entry>
   <entry>
     <title>Preparing Your SSH Fleet for the 2027 Ed25519 &amp; P-256 Sunset (OpenSSH 10.7 + Hybrid ML-DSA)</title>
     <link href="https://blog.eluvix.com/posts/preparing-for-the-2027-ed25519-and-p256-sunset-with-openssh-pqc/"/>

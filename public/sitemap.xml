@@ -2,7 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://blog.eluvix.com/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.eluvix.com/posts/eluvixos-v0-41-0-static-transition-fix-permafrost-split-and-ops-hardening/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.eluvix.com/posts/permafrost-open-source-baas-and-zero-delete-writers/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/posts/preparing-for-the-2027-ed25519-and-p256-sunset-with-openssh-pqc/</loc>
@@ -26,78 +34,94 @@
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/axonwall/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.eluvix.com/tags/baas/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/cryptography/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/dlp/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/eluvix/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/eluvixos/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/gitops/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.eluvix.com/tags/ldap/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/mcp/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.eluvix.com/tags/networking/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/nist/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/nonplayer/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.eluvix.com/tags/open-source/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/openssh/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/permafrost/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/pqc/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/qemu-guest-agent/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/release/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/security/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/sovereign-ai/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/uki/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/webauthn/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://blog.eluvix.com/tags/zfs/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>

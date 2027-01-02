@@ -5,8 +5,34 @@
     <link>https://blog.eluvix.com/</link>
     <description>Engineering dispatches from the sovereign Eluvix stack — Brain v2.0, Router, EluvixOS, and Permafrost.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://blog.eluvix.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>EluvixOS v0.41.0: Standalone Permafrost, Live Static-IP Transition Fix, and ZFS/LDAP Hardening</title>
+      <link>https://blog.eluvix.com/posts/eluvixos-v0-41-0-static-transition-fix-permafrost-split-and-ops-hardening/</link>
+      <guid isPermaLink="true">https://blog.eluvix.com/posts/eluvixos-v0-41-0-static-transition-fix-permafrost-split-and-ops-hardening/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>EluvixOS v0.41.0 completes the extraction of Permafrost into its own AGPL-3.0 repository, fixes a real-world DHCP-to-static lease-expiry outage bug in eluvixd, and rolls up ZFS/LDAP operator tooling from v0.40.x.</description>
+      <category>Releases</category>
+      <category>eluvixos</category>
+      <category>release</category>
+      <category>networking</category>
+      <category>permafrost</category>
+      <category>zfs</category>
+      <category>ldap</category>
+    </item>
+    <item>
+      <title>Permafrost Is Now Standalone (AGPL-3.0): Why Your Backup Writer Should Never Have Delete Permissions</title>
+      <link>https://blog.eluvix.com/posts/permafrost-open-source-baas-and-zero-delete-writers/</link>
+      <guid isPermaLink="true">https://blog.eluvix.com/posts/permafrost-open-source-baas-and-zero-delete-writers/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>We extracted Permafrost into its own AGPL-3.0 repository (Eluvixos/permafrost v0.41.0), removed s3:DeleteObject from the backup writer IAM policy, and launched our MSP Wholesale Partner tier.</description>
+      <category>Engineering</category>
+      <category>permafrost</category>
+      <category>security</category>
+      <category>open-source</category>
+      <category>baas</category>
+    </item>
     <item>
       <title>Preparing Your SSH Fleet for the 2027 Ed25519 &amp; P-256 Sunset (OpenSSH 10.7 + Hybrid ML-DSA)</title>
       <link>https://blog.eluvix.com/posts/preparing-for-the-2027-ed25519-and-p256-sunset-with-openssh-pqc/</link>
